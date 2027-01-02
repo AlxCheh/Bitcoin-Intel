@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-10T15:43:11Z",
+  "updated_at": "2027-01-02T14:45:22Z",
   "source": "mempool.space (посчитано самостоятельно из nVersion, не сторонний агрегатор)",
   "current": {
-    "period": 483,
-    "tip_height": 975317,
-    "period_start_height": 973728,
-    "blocks_counted": 1590,
+    "period": 487,
+    "tip_height": 982779,
+    "period_start_height": 981792,
+    "blocks_counted": 988,
     "period_size": 2016,
     "signaling_blocks": 0,
     "signal_pct": 0.0,
